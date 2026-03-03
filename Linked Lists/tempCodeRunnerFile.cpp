@@ -1,0 +1,1 @@
+head = insertEnd(head, 40);
